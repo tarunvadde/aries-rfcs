@@ -302,7 +302,7 @@ A signed binding request attachment appended to a request message might look lik
 
 ##### Binding in Credential
 
-The issued credential should be bound to the holder by including the did in the credential as `credentialSubject.id` or `holder`.
+The issued credential should be bound to the holder by including the did in the credential as `credentialSubject.id`.
 
 ## Drawbacks
 
